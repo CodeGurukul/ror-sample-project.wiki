@@ -14,4 +14,6 @@ Its not a perfect language
 - Ease of metaprogramming - and extending the language to create DSLs
 - Minimum of boilerplate stuff coding and management of configuration
 
-
+```ruby
+    "hello world"
+```
