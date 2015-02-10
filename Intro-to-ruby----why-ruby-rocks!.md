@@ -8,7 +8,9 @@ Its not a perfect language
 
 ### What makes Ruby unique?
 
-- Brevity
+- Brevity and Beauty
+- It's got Rails :)
+- 
 - RubyGems - extend the capability of language to surprisingly pleasant levels
 - A vibrant community that is always sharing the latest in ruby with minimum barriers
 - Ease of metaprogramming - and extending the language to create DSLs
