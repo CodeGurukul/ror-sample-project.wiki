@@ -1,0 +1,8 @@
+Ruby was made for programmer happiness.
+
+Yukihiro Matsumoto, the creator of the Ruby programming language
+
+Its not a perfect language
+
+> Instead of emphasizing the what, I want to emphasize the how part: how we feel while programming. That's Ruby's main difference from other language designs. I emphasize the feeling, in particular, how I feel using Ruby. I didn't work hard to make Ruby perfect for everyone, because you feel differently from me. No language can be perfect for everyone. 
+
