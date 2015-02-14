@@ -19,3 +19,5 @@ Its not a perfect language
 ```ruby
     "hello world"
 ```
+
+### The Genius of Ruby
