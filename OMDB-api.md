@@ -1,4 +1,8 @@
+```
+http GET http://www.omdbapi.com t=="the sopranos" -b | underscore print --color
+```
 
+outputs:
 
 ```json
 {
