@@ -1,0 +1,1 @@
+We'll be writing the movie app in plain old ruby. Then porting the same code over to Rails
