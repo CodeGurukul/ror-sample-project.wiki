@@ -1,4 +1,4 @@
-Ruby was made for programmer happiness.
+Ruby is about programmer joy.
 
 Yukihiro Matsumoto, the creator of the Ruby programming language
 
