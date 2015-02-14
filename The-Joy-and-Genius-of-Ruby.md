@@ -29,7 +29,5 @@ end
 ```
 
 ```ruby
-File.open("report.pdf", "w") do |file_handle|
   puts "4 is even" if 4.even?
-end
 ```
