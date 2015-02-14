@@ -8,7 +8,7 @@ Its not a perfect language
 
 ### What makes Ruby unique?
 
-- Brevity and Beauty
+- Brevity Beauty and Genius
 - It's got Rails :)
 - 
 - RubyGems - extend the capability of language to surprisingly pleasant levels
@@ -21,3 +21,9 @@ Its not a perfect language
 ```
 
 ### The Genius of Ruby
+
+```ruby
+File.open("report.pdf", "w") do |file_handle|
+  file_handle.write(report)
+end
+```
