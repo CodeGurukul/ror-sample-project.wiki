@@ -22,6 +22,8 @@ bundle install
 
 Next, create the `upcoming_development` database in `postgres`
 
+Then change the `username` in `config/database.yml` to your username. Same for password
+
 Then `rake db:migrate`
 
 And finally, `bundle exec rails server`
