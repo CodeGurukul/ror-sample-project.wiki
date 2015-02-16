@@ -1,4 +1,4 @@
-Install `git`, `ruby` and `rails` on windows using these instructions:
+Install `git`, `ruby`, `postgres` and `rails` on windows using these instructions:
 
 http://www.developingandrails.com/2015/02/install-ruby-on-rails-in-windows-and.html
 
